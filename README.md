@@ -97,7 +97,7 @@ Entre os recursos visuais estão:
 1. Clone este repositório:
 
 ```bash
-git clone https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git
+git clone https://github.com/luccasfsilva/simid
 ```
 
 2. Entre na pasta do projeto:
