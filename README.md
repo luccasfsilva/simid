@@ -2,7 +2,7 @@
 # 🖨️ SMID — Impressoras 3D
 
 <p align="center">
-  <img src="https://github.com/luccasfsilva/simid/blob/main/Sleekshot%202026-12-28%2022-39-51.png?raw=true" alt="SMID Logo" width="200">
+  <img src="https://github.com/luccasfsilva/simid/blob/main/Logo.png?raw=true" alt="SMID Logo" width="200">
 </p>
 
 <p align="center">
