@@ -71,6 +71,10 @@ html{scroll-behavior:smooth}
  .faixa{height:45vh}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.linha{display:grid;grid-template-columns:2fr 1fr;gap:.8em}
+.linha.meio{grid-template-columns:1fr 1fr}
+.linha label{min-width:0}
+.linha input,.linha select{width:100%;min-width:0}
 </style>
 </head>
 <body>
@@ -93,7 +97,9 @@ html{scroll-behavior:smooth}
 <h2>Faça seu pedido</h2>
 <label>Nome<input name="nome" autocomplete="name" required></label>
 <label>Telefone<input name="telefone" type="tel" autocomplete="tel" required></label>
-<label>Filamento<select name="Filamento" required><option value="">Selecione</option><option>PLA SUN</option><option>PLA MULTFILA</option><option>PETG c/ carretel</option><option>Cores dual color</option><option>Cores Tri color</option></select></label>
+<div class="linha"><label>Filamento<select name="Filamento" required><option value="">Selecione</option><option>PLA SUN</option><option>PLA MULTFILA</option><option>PETG c/ carretel</option><option>Cores dual color</option><option>Cores Tri color</option></select></label><label>Quantidade<input name="Quantidade" type="number" min="1" step="1" value="1" inputmode="numeric" required></label></div>
+<div class="linha meio"><label>Cor<input name="Cor" placeholder="Ex.: preto"></label><label>Tamanho<input name="Tamanho" placeholder="Ex.: 10 cm"></label></div>
+<label>Link do modelo (se tiver)<input name="Link" type="url" placeholder="https://"></label>
 <label>Pedido<textarea name="pedido" rows="4" required></textarea></label>
 <button type="button" id="enviar">Enviar</button>
 <div id="status" role="status"></div>
